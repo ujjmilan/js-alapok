@@ -358,33 +358,161 @@
 
 // console.log(calcAge(years[years.length - 1]));
 
-const friends = ["Talabér", "Tekla", "Tóbiás"]
-console.log(friends);
+// const friends = ["Talabér", "Tekla", "Tóbiás"]
+// console.log(friends);
 
-const newLenght = friends.push("Martin");
-console.log(newLenght);
+// const newLenght = friends.push("Martin");
+// console.log(newLenght);
 
-const newLenght2 = friends.unshift("Zsombor");
-console.log(newLenght2);
+// const newLenght2 = friends.unshift("Zsombor");
+// console.log(newLenght2);
 
-const popped = friends.pop();
-console.log(popped);
-console.log(friends);
+// const popped = friends.pop();
+// console.log(popped);
+// console.log(friends);
 
-const shifted = friends.shift();
-console.log(shifted);
-console.log(friends);
+// const shifted = friends.shift();
+// console.log(shifted);
+// console.log(friends);
 
-console.log(friends.indexOf("Tóbiás"));
-console.log(friends.indexOf("Dávid"));
+// console.log(friends.indexOf("Tóbiás"));
+// console.log(friends.indexOf("Dávid"));
 
-console.log(friends.includes("Tekla"));
-console.log(friends.includes("Balázs"));
+// console.log(friends.includes("Tekla"));
+// console.log(friends.includes("Balázs"));
 
-if (friends.includes("Tóbiás")) {
-    console.log(`Tóbiás a barátok között van ${friends.indexOf("Tóbiás")}. indexxel`);
+// if (friends.includes("Tóbiás")) {
+//     console.log(`Tóbiás a barátok között van ${friends.indexOf("Tóbiás")}. indexxel`);
+// }
+
+// else {
+//     console.log("Tóbiás nincs a barátok közt. ")
+// }
+
+// let kor = 15;
+
+// if (kor >= 0 && kor <= 17) {
+//     console.log("Még kiskorú vagy! ");
+// }
+
+// else if (kor >= 18 && kor <= 64) {
+//     console.log("Felnőtt vagy! ");
+// }
+
+// else if (kor >= 65) {
+//     console.log("Nyugdijas koru vagy");
+// }
+
+// else {
+//     console.log("Érvénytelen kor");
+// }
+
+// let age = 20;
+// let hasDriverLicense = true;
+
+
+// if (age >= 18 && hasDriverLicense == true) {
+//     console.log("Vezethetsz! ");
+// }
+
+// else {
+//     console.log("Te nem vezethetsz! ");
+// }
+
+// let szam = "25";
+
+// szam = Number(szam);
+
+// szam = szam + 15;
+
+// szam = szam * 2;
+
+// console.log(szam)
+// console.log(typeof szam)
+
+// let pontszam = 50;
+
+// if (pontszam >= 50) {
+//     console.log("Sikeres vizsga! ");
+// }
+
+// else if (pontszam < 50) {
+//     console.log("Sikertelen vizsga");
+// }
+
+// let nap = 9;
+
+// if (nap == 1) {
+//     console.log("Hétfő");
+// }
+
+// else if (nap == 2) {
+//     console.log("Kedd");
+// }
+
+// else if (nap == 3) {
+//     console.log("Szerda");
+// }
+
+// else if (nap == 4) {
+//     console.log("Csütörtök");
+// }
+
+// else if (nap == 5) {
+//     console.log("Péntek");
+// }
+
+// else if (nap == 6) {
+//     console.log("Szombat");
+// }
+
+// else if (nap == 7) {
+//     console.log("Vasárnap");
+// }
+
+// else {
+//     console.log("Érvénytelen nap. ");
+// }
+
+// let a = 10;
+// let b = 5;
+// let c = 2;
+
+// let eredmeny = (a + b) * c / 2;
+
+// console.log(eredmeny);
+
+// function osszeadas(a, b) {
+//     return a + b;
+// }
+
+// console.log(osszeadas(10, 20));
+
+
+function legnagyobb(a, b) {
+    if (a > b) {
+        return a;
+    }
+    else if (b > a) {
+        return b;
+    }
+    else {
+        return "Egyenlők";
+    }
 }
 
-else {
-    console.log("Tóbiás nincs a barátok közt. ")
+console.log(legnagyobb(10, 20));
+console.log(legnagyobb(10, 10));
+
+function legnagyobb(a, b) {
+    if (a > b) {
+        return a;
+    } else if (b > a) {
+        return b;
+    } else {
+        return "Egyenlők!";
+    }
 }
+
+console.log(legnagyobb(10, 20));
+console.log(legnagyobb(5, 5));
