@@ -488,31 +488,3 @@
 
 // console.log(osszeadas(10, 20));
 
-
-function legnagyobb(a, b) {
-    if (a > b) {
-        return a;
-    }
-    else if (b > a) {
-        return b;
-    }
-    else {
-        return "Egyenlők";
-    }
-}
-
-console.log(legnagyobb(10, 20));
-console.log(legnagyobb(10, 10));
-
-function legnagyobb(a, b) {
-    if (a > b) {
-        return a;
-    } else if (b > a) {
-        return b;
-    } else {
-        return "Egyenlők!";
-    }
-}
-
-console.log(legnagyobb(10, 20));
-console.log(legnagyobb(5, 5));
